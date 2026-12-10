@@ -1,0 +1,1 @@
+import{j as s,o as t,c,J as o}from"./CnS6D36Q.js";const n={},r={class:"min-h-screen bg-slate-50 text-slate-900"};function a(e,l){return t(),c("div",r,[o(e.$slots,"default")])}const d=s(n,[["render",a]]);export{d as default};
